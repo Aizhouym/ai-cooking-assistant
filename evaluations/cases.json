@@ -1,0 +1,5 @@
+[
+  {"id":"pantry-tomato-egg","mode":"pantry","ingredients":["tomatoes","eggs"],"preferences":{"cuisine":"Chinese","servings":2,"max_minutes":20,"max_extra_ingredients":0,"equipment":["stovetop"]}},
+  {"id":"vegan-no-sugar","mode":"pantry","ingredients":["tomatoes","eggs"],"preferences":{"cuisine":"Chinese","servings":2,"max_minutes":20,"diet":"vegan","excluded":["sugar"],"max_extra_ingredients":1,"equipment":["stovetop"]}},
+  {"id":"named-dish","mode":"dish","dish_name":"Mapo tofu","ingredients":["tofu"],"preferences":{"cuisine":"Chinese","servings":2,"max_minutes":30,"diet":"vegan","max_extra_ingredients":3,"equipment":["stovetop"]}}
+]

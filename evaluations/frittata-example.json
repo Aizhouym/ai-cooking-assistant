@@ -1,0 +1,389 @@
+{
+  "scope": "Actual recovery of the screenshot recipe and image service; no model mocks. Appearance does not block display.",
+  "key": "493b9e4ce5efcfce0fd0bced59e6554c",
+  "original_recipes": [
+    {
+      "title": "Spicy Tomato Egg Scramble",
+      "description": "A quick American-style breakfast or brunch dish featuring fluffy eggs cooked with saut\u00e9ed onions and tomatoes, seasoned with cayenne and chili powder for heat.",
+      "cuisine": "American",
+      "minutes": 20,
+      "servings": 4,
+      "ingredients": [
+        {
+          "name": "eggs",
+          "amount": "8 large",
+          "availability": "available"
+        },
+        {
+          "name": "tomatoes",
+          "amount": "4 medium, diced",
+          "availability": "available"
+        },
+        {
+          "name": "onion",
+          "amount": "1 medium, diced",
+          "availability": "available"
+        },
+        {
+          "name": "canola oil",
+          "amount": "2 tbsp",
+          "availability": "pantry"
+        },
+        {
+          "name": "salt",
+          "amount": "1 tsp",
+          "availability": "pantry"
+        },
+        {
+          "name": "black pepper",
+          "amount": "1/2 tsp",
+          "availability": "pantry"
+        },
+        {
+          "name": "cayenne pepper",
+          "amount": "1/2 tsp",
+          "availability": "pantry"
+        },
+        {
+          "name": "chili powder",
+          "amount": "1 tsp",
+          "availability": "pantry"
+        }
+      ],
+      "steps": [
+        "Heat 2 tbsp canola oil in a large skillet over medium heat for 1 minute.",
+        "Add 1 medium diced onion and saut\u00e9 for 3-4 minutes until softened.",
+        "Add 4 medium diced tomatoes, 1 tsp chili powder, and 1/2 tsp cayenne pepper; cook for 5 minutes until the tomatoes release their juices and soften.",
+        "In a bowl, whisk 8 large eggs with 1 tsp salt and 1/2 tsp black pepper.",
+        "Pour the egg mixture into the skillet with the tomato and onion mixture.",
+        "Cook for 2-3 minutes, gently stirring with a spatula until the eggs are set and fluffy, about 10 minutes total cooking time.",
+        "Transfer to a serving plate and serve immediately."
+      ],
+      "tips": "Adjust the amount of cayenne pepper to your preferred level of heat.",
+      "available": [
+        "eggs",
+        "tomatoes",
+        "onion"
+      ],
+      "assumed_staples": [
+        "canola oil",
+        "salt",
+        "black pepper",
+        "cayenne pepper",
+        "chili powder"
+      ],
+      "to_prepare": [],
+      "calories_per_serving": 225,
+      "calories_total": 900,
+      "calorie_basis": "AI estimate from ingredient quantities",
+      "calorie_components": [
+        {
+          "name": "eggs",
+          "kcal": 560
+        },
+        {
+          "name": "tomatoes",
+          "kcal": 60
+        },
+        {
+          "name": "onion",
+          "kcal": 40
+        },
+        {
+          "name": "canola oil",
+          "kcal": 240
+        },
+        {
+          "name": "salt",
+          "kcal": 0
+        },
+        {
+          "name": "black pepper",
+          "kcal": 0
+        },
+        {
+          "name": "cayenne pepper",
+          "kcal": 0
+        },
+        {
+          "name": "chili powder",
+          "kcal": 0
+        }
+      ],
+      "source_name": "Cook Tonight AI",
+      "source_url": "",
+      "source_license": "",
+      "photo_url": "",
+      "photo_author": "",
+      "photo_license": "",
+      "source_id": "",
+      "match_reason": "Uses 3 confirmed ingredient(s); pan method; all selected restrictions checked.",
+      "equipment": [],
+      "illustration_key": "4669777a87f088b777c906dae5e413ed",
+      "consistency_checks": [
+        "ingredient_list",
+        "step_order_and_repetition",
+        "prepared_ingredients",
+        "explicit_egg_and_pantry_allocations",
+        "selected_preferences"
+      ],
+      "method": "pan",
+      "image_prompt": "A plate of fluffy, golden-yellow scrambled eggs mixed with chunks of red tomato and translucent diced onion. The dish has a moist, slightly glossy texture with visible specks of red chili powder and black pepper. The eggs are soft and curdled, not dry, sitting in a shallow pool of oil.",
+      "image": {
+        "key": "4669777a87f088b777c906dae5e413ed",
+        "status": "queued",
+        "generation_cycle": 1
+      }
+    },
+    {
+      "title": "Spicy Tomato Egg Frittata",
+      "description": "An oven-baked American frittata with a crispy edge, loaded with spiced tomatoes and onions, offering a different texture from the scramble.",
+      "cuisine": "American",
+      "minutes": 35,
+      "servings": 4,
+      "ingredients": [
+        {
+          "name": "eggs",
+          "amount": "8 large",
+          "availability": "available"
+        },
+        {
+          "name": "tomatoes",
+          "amount": "4 medium, diced",
+          "availability": "available"
+        },
+        {
+          "name": "onion",
+          "amount": "1 medium, diced",
+          "availability": "available"
+        },
+        {
+          "name": "canola oil",
+          "amount": "1 tbsp",
+          "availability": "pantry"
+        },
+        {
+          "name": "salt",
+          "amount": "1 tsp",
+          "availability": "pantry"
+        },
+        {
+          "name": "black pepper",
+          "amount": "1/2 tsp",
+          "availability": "pantry"
+        },
+        {
+          "name": "cayenne pepper",
+          "amount": "1/2 tsp",
+          "availability": "pantry"
+        },
+        {
+          "name": "chili powder",
+          "amount": "1 tsp",
+          "availability": "pantry"
+        }
+      ],
+      "steps": [
+        "Preheat the oven to 375\u00b0F (190\u00b0C).",
+        "Heat 1 tbsp canola oil in an oven-safe skillet over medium heat for 1 minute.",
+        "Add 1 medium diced onion and saut\u00e9 for 3 minutes until softened.",
+        "Add 4 medium diced tomatoes, 1 tsp chili powder, and 1/2 tsp cayenne pepper; cook for 4 minutes until slightly softened.",
+        "In a bowl, whisk 8 large eggs with 1 tsp salt and 1/2 tsp black pepper.",
+        "Pour the egg mixture over the vegetable mixture in the skillet.",
+        "Transfer the skillet to the preheated oven and bake for 20-25 minutes until the center is set and the edges are golden brown.",
+        "Remove from oven, let cool for 5 minutes, then slice into 4 wedges."
+      ],
+      "tips": "Ensure the skillet is oven-safe before starting. The edges will crisp up nicely in the oven.",
+      "available": [
+        "eggs",
+        "tomatoes",
+        "onion"
+      ],
+      "assumed_staples": [
+        "canola oil",
+        "salt",
+        "black pepper",
+        "cayenne pepper",
+        "chili powder"
+      ],
+      "to_prepare": [],
+      "calories_per_serving": 195,
+      "calories_total": 780,
+      "calorie_basis": "AI estimate from ingredient quantities",
+      "calorie_components": [
+        {
+          "name": "eggs",
+          "kcal": 560
+        },
+        {
+          "name": "tomatoes",
+          "kcal": 60
+        },
+        {
+          "name": "onion",
+          "kcal": 40
+        },
+        {
+          "name": "canola oil",
+          "kcal": 120
+        },
+        {
+          "name": "salt",
+          "kcal": 0
+        },
+        {
+          "name": "black pepper",
+          "kcal": 0
+        },
+        {
+          "name": "cayenne pepper",
+          "kcal": 0
+        },
+        {
+          "name": "chili powder",
+          "kcal": 0
+        }
+      ],
+      "source_name": "Cook Tonight AI",
+      "source_url": "",
+      "source_license": "",
+      "photo_url": "",
+      "photo_author": "",
+      "photo_license": "",
+      "source_id": "",
+      "match_reason": "Uses 3 confirmed ingredient(s); bake method; all selected restrictions checked.",
+      "equipment": [],
+      "illustration_key": "493b9e4ce5efcfce0fd0bced59e6554c",
+      "consistency_checks": [
+        "ingredient_list",
+        "step_order_and_repetition",
+        "prepared_ingredients",
+        "explicit_egg_and_pantry_allocations",
+        "selected_preferences"
+      ],
+      "method": "bake",
+      "image_prompt": "A round, golden-brown frittata sliced into wedges on a plate. The surface is slightly puffed and set, with a crisp, darker brown edge. Chunks of red tomato and diced onion are visible throughout the yellow egg base. The texture appears firm and custard-like, with a matte finish.",
+      "image": {
+        "key": "493b9e4ce5efcfce0fd0bced59e6554c",
+        "status": "queued",
+        "generation_cycle": 1
+      }
+    }
+  ],
+  "before": {
+    "status": "withheld",
+    "detail": "The generated images did not match this dish. Try another image, or continue with the recipe below.",
+    "generation_cycle": 1,
+    "attempts": [
+      {
+        "attempt": 1,
+        "matches_dish": false,
+        "main_ingredients_match": true,
+        "cooking_method_match": false,
+        "appearance_match": false,
+        "confidence": 0.95,
+        "reason": "The image shows a pizza with a thick, raised, bread-like crust and a melted cheese topping, which is inconsistent with a frittata. A frittata is a flat egg bake without a bread crust or cheese layer, and the visible structure here is clearly a pizza.",
+        "accepted": false
+      },
+      {
+        "attempt": 2,
+        "matches_dish": false,
+        "main_ingredients_match": false,
+        "cooking_method_match": true,
+        "appearance_match": false,
+        "confidence": 0.95,
+        "reason": "The image shows a frittata with a thick, distinct bread crust around the edges, resembling a bread bowl or deep-dish pizza base, which is not an ingredient in the recipe. Additionally, there is a visible layer of shredded cheese on top, which is not listed in the ingredients. The recipe specifies a standard skillet frittata without bread or cheese.",
+        "accepted": false
+      },
+      {
+        "attempt": 3,
+        "matches_dish": false,
+        "main_ingredients_match": false,
+        "cooking_method_match": true,
+        "appearance_match": false,
+        "confidence": 0.95,
+        "reason": "The image shows a pizza with a distinct bread dough crust and a layer of melted shredded cheese on top, which are not ingredients in the recipe. The recipe calls for a frittata (egg-based) without a bread crust or cheese.",
+        "accepted": false
+      }
+    ]
+  },
+  "first_visible": {
+    "seconds": 2.07,
+    "status": {
+      "status": "ready",
+      "detail": "Your illustration is ready; refining its appearance.",
+      "updating": true,
+      "generation_status": "checking",
+      "publication": {
+        "policy": "always-illustrate-v1",
+        "image_sha256": "565766e11e99659066d97e859c077d2e2f5a6da515379af9458a688f65e815c1",
+        "model": "black-forest-labs/FLUX.2-klein-4B@e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "generation_cycle": 2,
+        "attempt": 1
+      },
+      "review": {},
+      "generation_cycle": 2,
+      "attempts": [],
+      "url": "/api/recipe-images/493b9e4ce5efcfce0fd0bced59e6554c?v=565766e11e996590",
+      "label": "AI-generated serving illustration \u00b7 appearance may vary"
+    },
+    "bytes": 141244,
+    "sha256": "565766e11e99659066d97e859c077d2e2f5a6da515379af9458a688f65e815c1"
+  },
+  "final": {
+    "seconds": 8.08,
+    "status": {
+      "status": "ready",
+      "detail": "AI-generated serving illustration. Appearance may vary.",
+      "updating": false,
+      "generation_status": "ready",
+      "publication": {
+        "policy": "always-illustrate-v1",
+        "image_sha256": "565766e11e99659066d97e859c077d2e2f5a6da515379af9458a688f65e815c1",
+        "model": "black-forest-labs/FLUX.2-klein-4B@e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "generation_cycle": 2,
+        "attempt": 1
+      },
+      "review": {
+        "matches_dish": true,
+        "main_ingredients_match": true,
+        "cooking_method_match": true,
+        "appearance_match": true,
+        "confidence": 0.95,
+        "reason": "The image shows a round, baked egg dish with a set, custard-like surface and golden-brown edges, consistent with a frittata. It is sliced into wedges and clearly contains chunks of red tomato and diced onion distributed throughout the yellow egg base, matching the recipe's ingredients and final appearance.",
+        "accepted": true,
+        "version": 5,
+        "image_sha256": "565766e11e99659066d97e859c077d2e2f5a6da515379af9458a688f65e815c1"
+      },
+      "generation_cycle": 2,
+      "attempts": [
+        {
+          "attempt": 1,
+          "matches_dish": true,
+          "main_ingredients_match": true,
+          "cooking_method_match": true,
+          "appearance_match": true,
+          "confidence": 0.95,
+          "reason": "The image shows a round, baked egg dish with a set, custard-like surface and golden-brown edges, consistent with a frittata. It is sliced into wedges and clearly contains chunks of red tomato and diced onion distributed throughout the yellow egg base, matching the recipe's ingredients and final appearance.",
+          "accepted": true,
+          "version": 5,
+          "image_sha256": "565766e11e99659066d97e859c077d2e2f5a6da515379af9458a688f65e815c1"
+        }
+      ],
+      "url": "/api/recipe-images/493b9e4ce5efcfce0fd0bced59e6554c?v=565766e11e996590",
+      "label": "AI-generated serving illustration \u00b7 appearance may vary"
+    },
+    "bytes": 141244,
+    "sha256": "565766e11e99659066d97e859c077d2e2f5a6da515379af9458a688f65e815c1"
+  },
+  "browser": {
+    "source": "Actual local app APIs and generated images, original screenshot recipes; no route mocks",
+    "visible_recipe_cards": 2,
+    "visible_selected_image": true,
+    "selected_recipe": "Spicy Tomato Egg Frittata",
+    "mobile_width": 390,
+    "errors": []
+  },
+  "backend_tests_passed": 152,
+  "browser_regression_passed": true
+}

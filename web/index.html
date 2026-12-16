@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ec">
+  <title>Cook Tonight · AI Cooking Assistant</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css?v=20261210-always-illustrate">
+  <script defer src="/static/app.js?v=20261210-always-illustrate"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✳</span><span>Cook Tonight<span class="brand-dot">.</span></span></div>
+    <div id="model-status" class="status"><span class="status-dot"></span><span>Checking local model</span></div>
+  </header>
+
+  <main class="layout">
+    <aside class="intro">
+      <div class="eyebrow">YOUR EVERYDAY COOKING COMPANION</div>
+      <h1>Cook something <em>great.</em></h1>
+      <p>Snap a dish you want to make, or show us what is in your fridge. Your local cooking assistant will take it from there.</p>
+      <div class="intro-art" aria-hidden="true">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="art-plate"><span>🍅</span><span>🥬</span><span>🥕</span><span>🧄</span></div>
+        <div class="art-caption">One photo · A great meal</div>
+      </div>
+      <div class="privacy-note"><span>⌁</span> Photos are analyzed on this app's server</div>
+    </aside>
+
+    <section class="workspace" aria-label="Cooking assistant">
+      <nav class="progress" aria-label="Progress">
+        <div class="progress-item active" data-progress="1"><span>01</span><b>What you have</b></div>
+        <div class="progress-line"></div>
+        <div class="progress-item" data-progress="2"><span>02</span><b>Confirm &amp; customize</b></div>
+        <div class="progress-line"></div>
+        <div class="progress-item" data-progress="3"><span>03</span><b>Your cooking plan</b></div>
+      </nav>
+
+      <div id="message" class="message" role="alert" hidden></div>
+
+      <section id="step-1" class="step">
+        <div class="step-heading"><span class="small-label">STEP 01 · START HERE</span><h2>Where shall we start?</h2><p>Choose a way to begin, then add a photo, dish name, or ingredients.</p></div>
+        <div class="mode-switch" role="group" aria-label="Choose a mode">
+          <button type="button" class="mode-option selected" data-mode="pantry"><span class="mode-icon">◫</span><strong>Use what I have</strong><small>Fridge photo or ingredient list</small></button>
+          <button type="button" class="mode-option" data-mode="dish"><span class="mode-icon">◉</span><strong>Recreate a dish</strong><small>Dish name or photo</small></button>
+        </div>
+        <div id="dish-input-wrap" hidden><label class="field-label" for="dish-input">Dish name (a photo is optional)</label><input id="dish-input" type="text" maxlength="100" placeholder="For example: Mapo tofu"></div>
+        <label for="image-input" id="dropzone" class="dropzone">
+          <input type="file" id="image-input" accept="image/jpeg,image/png,image/webp" hidden>
+          <div id="drop-empty"><span class="upload-icon">↥</span><strong>Click or drop a photo here</strong><small>JPG, PNG, or WebP · Up to 10 MB</small></div>
+          <div id="drop-preview" hidden><img id="preview-image" alt="Photo to analyze"><span>Click to change photo</span></div>
+        </label>
+        <label class="field-label" for="ingredient-text"><span id="ingredient-input-label">Or enter ingredients</span> <span id="text-hint">(list your main ingredients)</span></label>
+        <textarea id="ingredient-text" rows="3" placeholder="For example: tomatoes, eggs, onions, rice"></textarea>
+        <button id="analyze-button" class="primary-button" type="button">Analyze and continue <span>→</span></button>
+      </section>
+
+      <section id="step-2" class="step" hidden>
+        <div class="step-heading"><span class="small-label">STEP 02 · MAKE IT YOURS</span><h2>Confirm and make it yours.</h2><p id="confirm-description">Check and edit your ingredients before continuing.</p></div>
+        <section id="clarification" class="clarification" hidden aria-live="polite"><h3>Let’s be specific about your ingredients.</h3><p id="clarification-question"></p><div id="clarification-options" class="chips"></div><p>Choose foods above or type their names. You can also go back and add a photo.</p><button id="clarification-confirm" class="secondary-button" type="button">Confirm these ingredients</button></section>
+        <div id="recipe-progress" class="recipe-progress" hidden>
+          <div class="recipe-progress-top"><span class="recipe-progress-icon" aria-hidden="true">✳</span><span class="small-label">COOKING UP IDEAS</span><span id="recipe-progress-percent" class="recipe-progress-percent">5%</span></div>
+          <h3 id="recipe-progress-title">Reviewing your ingredients…</h3>
+          <p id="recipe-progress-tip">Good food takes a little thought. We are putting your plan together.</p>
+          <div id="recipe-progress-bar" class="recipe-progress-track" role="progressbar" aria-label="Estimated recipe preparation progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="5"><span id="recipe-progress-fill"></span></div>
+          <span id="task-status" class="recipe-progress-note" aria-live="polite">Estimated progress · Waiting for the server</span><button id="cancel-task" class="text-button" type="button">Cancel and edit preferences</button>
+        </div>
+        <div id="dish-choice-wrap" class="section-card" hidden><h3>The dish you want to make</h3><div id="dish-choices" class="dish-choices"></div><label class="field-label" for="dish-name">Or edit the dish name</label><input id="dish-name" type="text" maxlength="100" placeholder="Enter a dish name"></div>
+        <div class="section-card"><div class="card-heading"><h3 id="ingredient-heading">Ingredients you have</h3><span>Click × to remove</span></div><div id="ingredient-chips" class="chips"></div><div class="add-row"><input id="new-ingredient" type="text" maxlength="80" placeholder="Add an ingredient"><button id="add-ingredient" type="button">Add</button></div><p class="ingredient-guidance">List your main ingredients. Recipes may use basic oil, water, and seasonings; check those in your kitchen. Any other ingredients you need will be clearly listed.</p><p id="analysis-note" class="fine-print"></p></div>
+        <div class="section-card cuisine-card"><h3>What cuisine are you in the mood for?</h3><p class="cuisine-intro">Choose a country or food tradition before we find recipes. Your choice guides both the recipe library and Qwen.</p><p id="cuisine-context" class="ingredient-guidance" hidden></p><div class="cuisine-choices" role="group" aria-label="Choose a cuisine"><button type="button" class="cuisine-choice" data-cuisine="">Explore worldwide</button><button type="button" class="cuisine-choice" data-cuisine="Chinese">Chinese</button><button type="button" class="cuisine-choice" data-cuisine="Indian">Indian</button><button type="button" class="cuisine-choice" data-cuisine="Japanese">Japanese</button><button type="button" class="cuisine-choice" data-cuisine="Korean">Korean</button><button type="button" class="cuisine-choice" data-cuisine="Thai">Thai</button><button type="button" class="cuisine-choice" data-cuisine="Vietnamese">Vietnamese</button><button type="button" class="cuisine-choice" data-cuisine="Italian">Italian</button><button type="button" class="cuisine-choice" data-cuisine="Mexican">Mexican</button><button type="button" class="cuisine-choice" data-cuisine="Turkish">Turkish</button><button type="button" class="cuisine-choice" data-cuisine="Nigerian">Nigerian</button><button type="button" class="cuisine-choice" data-cuisine="Ethiopian">Ethiopian</button><button type="button" class="cuisine-choice" data-cuisine="American">American</button><button type="button" class="cuisine-choice" data-cuisine="other">Another country…</button></div><label id="custom-cuisine-wrap" class="field-label" for="custom-cuisine" hidden>Country or food tradition<input id="custom-cuisine" type="text" maxlength="80" placeholder="For example: Jamaican, Persian, Southern US"></label></div>
+        <div class="section-card"><h3>Your cooking preferences</h3><div class="two-col"><label>Servings<input id="servings" type="number" min="1" max="12" step="1" required value="2" aria-describedby="servings-error"><span id="servings-error" class="field-error" hidden></span></label><label>Maximum time<select id="max-minutes"><option value="20">20 minutes</option><option value="30">30 minutes</option><option value="45" selected>45 minutes</option><option value="60">60 minutes</option><option value="90">90 minutes</option><option value="120">120 minutes</option></select></label><label>Diet<select id="diet"><option value="any">No restrictions</option><option value="vegetarian">Vegetarian</option><option value="vegan">Vegan</option></select></label><label>Taste preferences<input id="taste" type="text" maxlength="80" placeholder="For example: mild, lightly spicy"></label></div><div class="two-col"><label>Allergies<input id="allergies" type="text" placeholder="For example: peanuts, milk"></label><label>Ingredients to avoid<input id="excluded" type="text" placeholder="For example: cilantro, mushrooms"></label></div><div class="two-col"><label>Additional main ingredients<select id="max-extra"><option value="0">Only what I have</option><option value="1">At most 1 extra</option><option value="2">At most 2 extras</option><option value="3" selected>At most 3 extras</option><option value="5">At most 5 extras</option></select></label><div><span class="field-label">Available equipment</span><div id="equipment-choices" class="equipment-choices"><label><input type="checkbox" value="stovetop" checked> Stovetop, pan &amp; pot</label><label><input type="checkbox" value="oven"> Oven</label><label><input type="checkbox" value="steamer"> Steamer</label><label><input type="checkbox" value="microwave"> Microwave</label><label><input type="checkbox" value="blender"> Blender</label><label><input type="checkbox" value="grill"> Grill</label></div></div></div><p class="fine-print">Mild dishes omit pepper heat and hot sauces. Having an ingredient does not confirm you have enough for every serving. Check the quantities in your chosen recipe.</p><p class="fine-print">For serious food allergies, check every ingredient and package label yourself.</p></div>
+        <div class="actions"><button class="text-button" type="button" data-back="1">← Edit input</button><button id="recommend-button" class="primary-button" type="button">Find recipes <span>→</span></button></div>
+      </section>
+
+      <section id="step-3" class="step" hidden>
+        <div class="step-heading"><span class="small-label">STEP 03 · LET'S COOK</span><h2>Let's make dinner.</h2><p id="result-subtitle">A cooking plan made for you.</p></div>
+        <p id="result-notice" class="ingredient-guidance" hidden></p><p class="picker-hint">Choose a recipe card to explore · Swipe to see more</p>
+        <div id="recipe-picker" class="recipe-picker" aria-label="Choose a recipe"></div>
+        <div id="recipe-list" class="recipe-list"></div>
+        <div class="result-tools"><button id="favorite-recipe" class="secondary-button" type="button">♡ Save recipe</button><button id="copy-shopping" class="secondary-button" type="button">Copy shopping list</button><button id="cook-mode" class="secondary-button" type="button">Start cooking</button></div>
+        <details class="section-card"><summary>Replace an ingredient and find new recipes</summary><p class="fine-print">Choose an ingredient to avoid and name a replacement you have. We will recheck all recipes, restrictions, and calories.</p><div class="two-col"><label>Replace<select id="replace-from"></select></label><label>Use instead<input id="replace-with" type="text" maxlength="80" placeholder="For example: firm tofu"></label></div><button id="replace-button" class="secondary-button" type="button">Find recipes with this replacement</button></details>
+        <section id="cooking-mode" class="section-card" hidden aria-live="polite"><span id="cooking-counter" class="small-label"></span><p id="cooking-instruction"></p><div class="actions"><button id="previous-step" class="secondary-button" type="button">Previous</button><button id="next-step" class="secondary-button" type="button">Next</button></div><label class="field-label" for="timer-minutes">Timer in minutes</label><div class="add-row"><input id="timer-minutes" type="number" min="0.1" max="240" step="0.1" value="5"><button id="timer-start" type="button">Start timer</button><button id="timer-stop" type="button">Stop</button></div><p id="timer-display" role="timer"></p><button id="close-cooking" class="text-button" type="button">Close cooking mode</button></section>
+        <div class="actions"><button class="text-button" type="button" data-back="2">← Adjust preferences</button><button id="start-over" class="secondary-button" type="button">Start over</button></div>
+      </section>
+      <section id="saved-kitchen" class="saved-kitchen" hidden><h3>Your kitchen notebook</h3><p class="fine-print">Recent plans and saved recipes stay in this browser. Uploaded photos are not saved.</p><div id="saved-items"></div><button id="clear-notebook" class="text-button" type="button">Clear notebook</button></section>
+    </section>
+  </main>
+  <footer>Make more with what you have. <span>·</span> AI Cooking Assistant</footer>
+</body>
+</html>

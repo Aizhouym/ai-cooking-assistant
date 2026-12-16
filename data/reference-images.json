@@ -1,0 +1,32 @@
+[
+  {
+    "id": "tomato-egg-pan",
+    "cuisine": "Chinese",
+    "method": "pan",
+    "main_ingredients": [
+      "tomato",
+      "egg"
+    ],
+    "allowed_extras": [
+      "onion"
+    ],
+    "asset": "recipe-tomato-egg.webp",
+    "sha256": "e7aedc2a02d964a4d8e2d541f7223d51ef37433978bd6d57a83db7215a65696d",
+    "provenance": "AI-generated reference image, visually inspected during development. This depicts the dish style, not an exact serving of the generated recipe."
+  },
+  {
+    "id": "tomato-egg-soup",
+    "cuisine": "Chinese",
+    "method": "soup",
+    "main_ingredients": [
+      "tomato",
+      "egg"
+    ],
+    "allowed_extras": [
+      "onion"
+    ],
+    "asset": "reference-tomato-egg-soup.png",
+    "sha256": "0a8a2d09244add2892d0c25c89c4a50277eb264c8849da5a0029f97489c87c38",
+    "provenance": "AI-generated reference image, visually inspected during development. This depicts the dish style, not an exact serving of the generated recipe."
+  }
+]

@@ -1,0 +1,6 @@
+# Use a separate virtual environment with CUDA-enabled PyTorch installed.
+-r requirements.txt
+diffusers==0.37.1
+accelerate>=1.0,<2
+transformers==4.57.6
+huggingface-hub>=0.34,<1
